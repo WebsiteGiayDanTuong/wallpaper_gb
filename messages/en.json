@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "siteName": "Wallpaper GB",
+    "title": "Wallpaper and wall murals",
+    "description": "Wallpaper, wall murals and interior decoration products."
+  },
+  "nav": {
+    "label": "Main menu",
+    "wallpaper": "Wallpaper",
+    "wall_murals": "Wall murals",
+    "others": "Other products",
+    "sales": "Promotions",
+    "news": "News"
+  },
+  "topBar": {
+    "categories": "Wallpaper · Wall murals · Other products · Promotions"
+  },
+  "localeSwitcher": {
+    "label": "Language",
+    "vi": "Tiếng Việt",
+    "en": "English"
+  },
+  "footer": {
+    "rights": "© {year} Wallpaper GB"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "This address does not exist or has moved.",
+    "backHome": "Back to home"
+  }
+}

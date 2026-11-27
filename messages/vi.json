@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "siteName": "Wallpaper GB",
+    "title": "Giấy dán tường và tranh dán tường",
+    "description": "Giấy dán tường, tranh dán tường và sản phẩm trang trí nội thất."
+  },
+  "nav": {
+    "label": "Menu chính",
+    "wallpaper": "Giấy dán tường",
+    "wall_murals": "Tranh dán tường",
+    "others": "Sản phẩm khác",
+    "sales": "Khuyến mại",
+    "news": "Tin tức"
+  },
+  "topBar": {
+    "categories": "Giấy dán tường · Tranh dán tường · Sản phẩm khác · Khuyến mại"
+  },
+  "localeSwitcher": {
+    "label": "Ngôn ngữ",
+    "vi": "Tiếng Việt",
+    "en": "English"
+  },
+  "footer": {
+    "rights": "© {year} Wallpaper GB"
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "description": "Đường dẫn bạn mở không tồn tại hoặc đã được chuyển đi.",
+    "backHome": "Về trang chủ"
+  }
+}
